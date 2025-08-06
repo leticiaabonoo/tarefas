@@ -4,8 +4,8 @@ const urlsToCache = [
     '/tarefas/index.html',
     '/tarefas/style.css',
     '/tarefas/manifest.json',
-    '/tarefas/icons/icon-192x192.png',
-    '/tarefas/icons/icon-512x512.png'
+    '/tarefas/icons/arvore.png',
+    '/tarefas/icons/borboleta.png'
 ];
 
 self.addEventListener('install', event => {
